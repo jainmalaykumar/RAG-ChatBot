@@ -7,7 +7,7 @@ def run_test(cfg, label):
     bot = RAGChatbot(cfg)
 
     with PerformanceMonitor() as perf:
-        bot.ask("Explain RAG briefly")
+        bot.ask("What is FAS?")
 
     return perf.latency, perf.ram
 
