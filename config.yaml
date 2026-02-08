@@ -1,0 +1,22 @@
+system:
+  device: "auto"
+
+model:
+  name: "TinyLlama/TinyLlama-1.1B-Chat-v1.0"
+  max_tokens: 256
+  temperature: 0.1
+
+  quantization:
+    enabled: false        # toggled during benchmark
+    compute_dtype: "float16"
+
+retrieval:
+  chunk_size: 500
+  chunk_overlap: 50
+  k_docs: 3
+  embeddings_model: "sentence-transformers/all-MiniLM-L6-v2"
+  vector_db_path: "./chroma_db"
+
+data:
+  source_dir: "/Users/malaykumarjain/Downloads/DL Project Report Group_9.pdf"
+

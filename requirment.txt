@@ -1,0 +1,25 @@
+# ===== Core LLM Runtime =====
+torch
+transformers
+accelerate
+bitsandbytes
+
+# ===== LangChain Ecosystem =====
+langchain
+langchain-core
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+
+# ===== Vector Database =====
+chromadb
+
+# ===== Embeddings =====
+sentence-transformers
+
+# ===== Document Parsing =====
+pypdf
+
+# ===== Utilities =====
+pyyaml
+psutil
